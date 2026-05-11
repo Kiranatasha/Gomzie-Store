@@ -39,7 +39,7 @@ export function Navbar() {
           <img
             src="/gomzie-logo.png"
             alt="GOMZIE STORE"
-            className="relative h-8 w-auto drop-shadow-[0_0_12px_rgba(255,79,163,0.3)] transition duration-300 group-hover:drop-shadow-[0_0_16px_rgba(255,79,163,0.5)] sm:h-9"
+            className="relative flex-shrink-0 h-8 w-auto drop-shadow-[0_0_12px_rgba(255,79,163,0.3)] transition duration-300 group-hover:drop-shadow-[0_0_16px_rgba(255,79,163,0.5)] sm:h-9"
           />
         </a>
 

@@ -797,9 +797,15 @@ body {
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background;
+    color: #ffffff !important;
   }
   html {
     @apply font-sans;
   }
+}
+
+/* Pricing text color override */
+.product-card span {
+  color: #ffffff !important;
 }

@@ -88,10 +88,10 @@ export function FooterSection() {
                   href="https://www.tiktok.com/@helpmestore?_r=1&_t=ZS-96BTA7cXsym"
                   target="_blank"
                   rel="noreferrer"
-                  className="social-bubble-btn group relative inline-flex items-center gap-2 rounded-full border border-pink/40 bg-pink/8 px-6 py-3 backdrop-blur-xl transition duration-300 hover:-translate-y-1"
+                  className="social-bubble-btn group relative inline-flex items-center gap-2 rounded-full border border-pink/60 bg-black px-6 py-3 backdrop-blur-xl transition duration-300 hover:-translate-y-1"
                 >
                   <div className="absolute -inset-3 rounded-full bg-gradient-to-r from-pink/20 to-transparent opacity-0 blur-lg transition duration-300 group-hover:opacity-100" />
-                  <Music className="relative h-4 w-4 text-pink drop-shadow-[0_0_8px_rgba(255,79,163,0.4)] transition duration-300 group-hover:drop-shadow-[0_0_12px_rgba(255,79,163,0.6)]" />
+                  <Music className="relative h-4 w-4 text-white drop-shadow-[0_0_8px_rgba(255,79,163,0.4)] transition duration-300 group-hover:drop-shadow-[0_0_12px_rgba(255,79,163,0.6)]" />
                   <span className="relative font-body text-xs font-bold uppercase tracking-[0.24em] text-white">
                     TikTok
                   </span>
@@ -101,10 +101,10 @@ export function FooterSection() {
                   href="https://www.instagram.com/gomziestore/"
                   target="_blank"
                   rel="noreferrer"
-                  className="social-bubble-btn group relative inline-flex items-center gap-2 rounded-full border border-pink/40 bg-pink/8 px-6 py-3 backdrop-blur-xl transition duration-300 hover:-translate-y-1"
+                  className="social-bubble-btn group relative inline-flex items-center gap-2 rounded-full border border-pink/60 bg-black px-6 py-3 backdrop-blur-xl transition duration-300 hover:-translate-y-1"
                 >
                   <div className="absolute -inset-3 rounded-full bg-gradient-to-r from-pink/20 to-transparent opacity-0 blur-lg transition duration-300 group-hover:opacity-100" />
-                  <Camera className="relative h-4 w-4 text-pink drop-shadow-[0_0_8px_rgba(255,79,163,0.4)] transition duration-300 group-hover:drop-shadow-[0_0_12px_rgba(255,79,163,0.6)]" />
+                  <Camera className="relative h-4 w-4 text-white drop-shadow-[0_0_8px_rgba(255,79,163,0.4)] transition duration-300 group-hover:drop-shadow-[0_0_12px_rgba(255,79,163,0.6)]" />
                   <span className="relative font-body text-xs font-bold uppercase tracking-[0.24em] text-white">
                     Instagram
                   </span>
